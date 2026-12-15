@@ -62,6 +62,15 @@ Change or disable these before using real data. Every password must have **at le
 - **Locked after 5 wrong passwords**: the account stays locked until the admin presses Unlock (or sets a new password) in Approvals, under "Locked accounts and password help".
 - **Forgot password**: in the full website version, set `SMTP_HOST`, `SMTP_PORT`, `SMTP_USER`, `SMTP_PASSWORD`, `SMTP_FROM` and `APP_URL`, and the user gets an email with a reset link that works once, for 30 minutes. Without email settings (and in the claude.ai demo, which cannot send email), the request goes to the admin, who sets a new password for them.
 
+## Easiest way to open it on your laptop (Python only, no Docker)
+
+1. Install Python 3.11 or newer from https://www.python.org/downloads/ (on Windows, tick "Add Python to PATH").
+2. Download this repository (Code, Download ZIP) and unzip it.
+3. Windows: double-click `start-windows.bat`. Mac/Linux: run `./start-mac.sh`.
+4. Your browser opens http://localhost:8000. Sign in as admin@humanxlab.fahad / Admin@12345.
+
+The first run takes a minute or two to set up. Data is saved in `backend/humanxlab.db` (SQLite). The ready-built website is in `backend/web`; rebuild it with `NEXT_OUTPUT=export npx next build` in `frontend/` and copy `out/` there after changing the frontend.
+
 ## Run it locally
 
 **Option A, Docker (MySQL + API + web):**
