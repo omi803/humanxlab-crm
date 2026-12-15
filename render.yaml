@@ -1,0 +1,15 @@
+# Render Blueprint: one free web service running the whole Human x Lab website.
+services:
+  - type: web
+    name: humanxlab-crm
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/health
+    envVars:
+      - key: SECRET_KEY
+        generateValue: true
+      - key: REQUIRE_APPROVAL
+        value: "true"
+      - key: DATABASE_URL   # paste a MySQL URL: mysql+pymysql://USER:PASS@HOST:PORT/DB  (leave empty to use SQLite)
+        sync: false

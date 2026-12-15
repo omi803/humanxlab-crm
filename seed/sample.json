@@ -1,0 +1,390 @@
+{
+ "users": [
+  {
+   "key": "admin",
+   "name": "Admin",
+   "email": "admin@humanxlab.fahad",
+   "password": "Admin@12345",
+   "role": "admin",
+   "phone": "0400 111 201"
+  },
+  {
+   "key": "manager",
+   "name": "Daniel Brooks",
+   "email": "manager@humanxlab.demo",
+   "password": "Manager@12345",
+   "role": "manager",
+   "phone": "0400 111 202"
+  },
+  {
+   "key": "staff",
+   "name": "Priya Nair",
+   "email": "staff@humanxlab.demo",
+   "password": "Staff@12345",
+   "role": "staff",
+   "phone": "0400 111 203"
+  },
+  {
+   "key": "staff2",
+   "name": "Tom Gallagher",
+   "email": "tom@humanxlab.demo",
+   "password": "Staff@12345",
+   "role": "staff",
+   "phone": "0400 111 204"
+  },
+  {
+   "key": "viewer",
+   "name": "Grace Liu",
+   "email": "viewer@humanxlab.demo",
+   "password": "Viewer@12345",
+   "role": "viewer",
+   "phone": "0400 111 205"
+  },
+  {
+   "key": "sales",
+   "name": "Ravi Kumar",
+   "email": "sales@humanxlab.demo",
+   "password": "Sales@12345",
+   "role": "sales",
+   "phone": "0400 111 206"
+  },
+  {
+   "key": "lead",
+   "name": "Emma Walsh",
+   "email": "projects@humanxlab.demo",
+   "password": "Projects@12345",
+   "role": "project_lead",
+   "phone": "0400 111 207"
+  },
+  {
+   "key": "support",
+   "name": "Leo Chen",
+   "email": "support@humanxlab.demo",
+   "password": "Support@12345",
+   "role": "support",
+   "phone": "0400 111 208"
+  },
+  {
+   "key": "finance",
+   "name": "Mia Thompson",
+   "email": "finance@humanxlab.demo",
+   "password": "Finance@12345",
+   "role": "finance",
+   "phone": "0400 111 209"
+  }
+ ],
+ "clients": [
+  {
+   "key": "c1",
+   "organisation": "Harbourline Logistics",
+   "industry": "Transport",
+   "contact_name": "Mark Ellison",
+   "email": "mark@harbourline.example",
+   "phone": "03 6200 1101",
+   "address": "12 Wharf Rd, Hobart TAS",
+   "services": "Fleet tracking app, IT support",
+   "status": "Active",
+   "notes": "Wants monthly progress calls.",
+   "owner": "staff"
+  },
+  {
+   "key": "c2",
+   "organisation": "Greenleaf Dental Group",
+   "industry": "Healthcare",
+   "contact_name": "Dr Sana Iqbal",
+   "email": "sana@greenleaf.example",
+   "phone": "03 6200 2202",
+   "address": "88 Elizabeth St, Hobart TAS",
+   "services": "Booking website, cloud backup",
+   "status": "Active",
+   "notes": "Privacy is a priority: patient data stays in Australia.",
+   "owner": "manager"
+  },
+  {
+   "key": "c3",
+   "organisation": "Tasman Builders Co",
+   "industry": "Construction",
+   "contact_name": "Liam O'Connor",
+   "email": "liam@tasman.example",
+   "phone": "03 6200 3303",
+   "address": "5 Main Rd, Glenorchy TAS",
+   "services": "Site reporting dashboard",
+   "status": "Prospect",
+   "notes": "Met at the Hobart business expo.",
+   "owner": "staff2"
+  },
+  {
+   "key": "c4",
+   "organisation": "Bluegum Education",
+   "industry": "Education",
+   "contact_name": "Hannah Moore",
+   "email": "hannah@bluegum.example",
+   "phone": "03 6200 4404",
+   "address": "201 Macquarie St, Hobart TAS",
+   "services": "Student portal, AI chatbot",
+   "status": "Active",
+   "notes": "",
+   "owner": "staff"
+  },
+  {
+   "key": "c5",
+   "organisation": "Riverside Cafe Collective",
+   "industry": "Hospitality",
+   "contact_name": "Jo Tran",
+   "email": "jo@riverside.example",
+   "phone": "03 6200 5505",
+   "address": "3 Salamanca Pl, Hobart TAS",
+   "services": "POS integration",
+   "status": "Inactive",
+   "notes": "Project finished in 2025.",
+   "owner": "manager"
+  }
+ ],
+ "enquiries": [
+  {
+   "title": "Driver mobile app phase 2",
+   "client": "c1",
+   "source": "Existing client",
+   "service": "Mobile app",
+   "value": 42000,
+   "stage": "Negotiation",
+   "assigned": "staff"
+  },
+  {
+   "title": "Patient reminder SMS",
+   "client": "c2",
+   "source": "Email",
+   "service": "Integration",
+   "value": 9500,
+   "stage": "Quotation",
+   "assigned": "manager"
+  },
+  {
+   "title": "Site safety reporting dashboard",
+   "client": "c3",
+   "source": "Event",
+   "service": "Web application",
+   "value": 28000,
+   "stage": "Consultation",
+   "assigned": "staff2"
+  },
+  {
+   "title": "AI chatbot for enrolments",
+   "client": "c4",
+   "source": "Website form",
+   "service": "AI solution",
+   "value": 18500,
+   "stage": "New Enquiry",
+   "assigned": "sales"
+  },
+  {
+   "title": "Student portal upgrade",
+   "client": "c4",
+   "source": "Existing client",
+   "service": "Web application",
+   "value": 36000,
+   "stage": "Won",
+   "assigned": "staff"
+  },
+  {
+   "title": "Loyalty app",
+   "client": "c5",
+   "source": "Phone",
+   "service": "Mobile app",
+   "value": 12000,
+   "stage": "Lost",
+   "assigned": "manager"
+  }
+ ],
+ "quotations": [
+  {
+   "reference": "Q-2026-001",
+   "client": "c1",
+   "services": "Driver app phase 2: offline mode, photo proof of delivery",
+   "amount": 41500,
+   "status": "Sent",
+   "valid_until": "+20",
+   "assigned": "staff"
+  },
+  {
+   "reference": "Q-2026-002",
+   "client": "c2",
+   "services": "SMS reminders integrated with booking system",
+   "amount": 9200,
+   "status": "Pending approval",
+   "valid_until": "+10",
+   "assigned": "finance"
+  },
+  {
+   "reference": "Q-2026-003",
+   "client": "c4",
+   "services": "Student portal upgrade, 3 milestones",
+   "amount": 35800,
+   "status": "Accepted",
+   "valid_until": "-15",
+   "assigned": "staff"
+  }
+ ],
+ "projects": [
+  {
+   "name": "Student portal upgrade",
+   "client": "c4",
+   "requirements": "Single sign-on, mobile layout, timetable view.",
+   "status": "In progress",
+   "progress": 55,
+   "start_date": "-40",
+   "due_date": "+35",
+   "assigned": "staff",
+   "milestones": [
+    {
+     "title": "Design sign-off",
+     "due": "-25",
+     "done": true
+    },
+    {
+     "title": "SSO integration",
+     "due": "-3",
+     "done": true
+    },
+    {
+     "title": "Timetable module",
+     "due": "+12",
+     "done": false
+    },
+    {
+     "title": "Go live",
+     "due": "+35",
+     "done": false
+    }
+   ]
+  },
+  {
+   "name": "Fleet tracking app",
+   "client": "c1",
+   "requirements": "Live GPS map, driver check-ins, weekly report.",
+   "status": "In progress",
+   "progress": 80,
+   "start_date": "-90",
+   "due_date": "+8",
+   "assigned": "lead",
+   "milestones": [
+    {
+     "title": "MVP release",
+     "due": "-30",
+     "done": true
+    },
+    {
+     "title": "Reporting",
+     "due": "+8",
+     "done": false
+    }
+   ]
+  },
+  {
+   "name": "Cloud backup rollout",
+   "client": "c2",
+   "requirements": "Nightly encrypted backups for 4 clinics.",
+   "status": "Planning",
+   "progress": 10,
+   "start_date": "+3",
+   "due_date": "+45",
+   "assigned": "manager",
+   "milestones": [
+    {
+     "title": "Audit current storage",
+     "due": "+7",
+     "done": false
+    }
+   ]
+  },
+  {
+   "name": "POS integration",
+   "client": "c5",
+   "requirements": "Connect POS to accounting.",
+   "status": "Completed",
+   "progress": 100,
+   "start_date": "-300",
+   "due_date": "-200",
+   "assigned": "manager",
+   "milestones": []
+  }
+ ],
+ "activities": [
+  {
+   "type": "Meeting",
+   "subject": "Phase 2 scope workshop",
+   "client": "c1",
+   "due_date": "+2",
+   "status": "Open",
+   "assigned": "staff"
+  },
+  {
+   "type": "Call",
+   "subject": "Follow up on SMS quotation",
+   "client": "c2",
+   "due_date": "-2",
+   "status": "Open",
+   "assigned": "manager"
+  },
+  {
+   "type": "Email",
+   "subject": "Send dashboard mock-ups",
+   "client": "c3",
+   "due_date": "+5",
+   "status": "Open",
+   "assigned": "sales"
+  },
+  {
+   "type": "Follow-up",
+   "subject": "Check chatbot requirements",
+   "client": "c4",
+   "due_date": "-1",
+   "status": "Open",
+   "assigned": "staff"
+  },
+  {
+   "type": "Meeting",
+   "subject": "Monthly progress review",
+   "client": "c4",
+   "due_date": "-8",
+   "status": "Done",
+   "assigned": "staff",
+   "notes": "Client happy with SSO work."
+  },
+  {
+   "type": "Note",
+   "subject": "Client prefers Teams over phone",
+   "client": "c1",
+   "due_date": "-12",
+   "status": "Done",
+   "assigned": "staff"
+  }
+ ],
+ "tickets": [
+  {
+   "title": "Login timeout on POS dashboard",
+   "client": "c5",
+   "priority": "Medium",
+   "status": "Resolved",
+   "assigned": "manager",
+   "description": "Users logged out after 5 minutes.",
+   "resolution": "Session length set to 8 hours."
+  },
+  {
+   "title": "Map not loading on older Android",
+   "client": "c1",
+   "priority": "High",
+   "status": "In progress",
+   "assigned": "support",
+   "description": "Android 9 devices show blank map."
+  },
+  {
+   "title": "Request new admin user",
+   "client": "c4",
+   "priority": "Low",
+   "status": "Open",
+   "assigned": "staff",
+   "description": "New IT officer needs access."
+  }
+ ]
+}

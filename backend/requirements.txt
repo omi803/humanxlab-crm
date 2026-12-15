@@ -1,0 +1,11 @@
+fastapi==0.115.14
+uvicorn[standard]==0.57.0
+SQLAlchemy==2.1.10
+PyMySQL==1.2.4
+cryptography==51.0.1
+PyJWT==2.15.1
+python-multipart==0.0.34
+pydantic==2.14.4
+# tests
+httpx
+pytest

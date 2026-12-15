@@ -1,0 +1,8 @@
+**/node_modules
+**/.next
+**/.venv
+**/*.db
+**/uploads
+**/__pycache__
+frontend/artifact/dist
+frontend/out
